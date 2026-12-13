@@ -124,26 +124,8 @@ The gripper wait segments deliberately retain at least 63 repeated rows. This
 is important because Scene 6 needs up to 0.625 seconds to complete a gripper
 opening or closing action.
 
-## Validation status and limitations
 
-The numerical regression tests pass, including the reference odometry,
-forward-kinematics, Jacobian, and controller examples published on the course
-page. The generated animation files are also checked for 13 numeric columns
-and a 0.01-second sample interval.
 
-**The CSV files have not yet been validated in CoppeliaSim Scene 6.** A
-kinematic run alone cannot confirm that the fingers physically grasp the cube
-or that the cube remains in the gripper during transport. Before treating any
-case as a successful pick-and-place result, load its CSV into the official
-Scene 6, inspect the motion, tune the gains if needed, and record the actual
-simulation as `coppeliasim.mp4` in the matching result folder.
 
-The `best` and `overshoot` folder names currently identify the intended
-experiments; they are not a claim that the gain settings have already been
-confirmed as the best response or as a repeatable overshoot response in
-CoppeliaSim.
 
-## Reference
 
-Northwestern University, *Modern Robotics — Mobile Manipulation Capstone*:
-https://hades.mech.northwestern.edu/index.php/Mobile_Manipulation_Capstone
