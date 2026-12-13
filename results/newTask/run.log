@@ -1,0 +1,18 @@
+Case: newTask
+Command: python code/run_case.py --out results/newTask --name newTask --mode ff_p --kp 2.0 --ki 0.0
+Controller: ff_p
+Kp: 2.0
+Ki: 0.0
+Maximum wheel/joint speed: 8.0 rad/s
+Damping: 0.05
+Initial cube pose (x, y, theta): (0.85, 0.25, 0.25)
+Goal cube pose (x, y, theta): (-0.25, -0.8, -1.0471975511965976)
+Initial robot configuration: [0.550000, 0.220000, 0.180000, 0.000000, 0.000000, 0.200000, -1.600000, 0.000000, 0.000000, 0.000000, 0.000000, 0.000000]
+Initial position error: 0.673228 m
+Initial orientation error: 32.960362 deg
+Trajectory samples: 1843
+CSV rows: 1843
+CSV timestep: 0.01 s
+Final error norm: 0.084988
+Generated kinematic simulation outputs.
+CoppeliaSim grasp and placement have not been verified by this script.
